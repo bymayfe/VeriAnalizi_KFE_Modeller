@@ -1,0 +1,39 @@
+# Veri dosyalari ve ciktilar (mahrem veya buyuk dosyalar)
+*.xlsx
+*.csv
+*.pdf
+*.docx
+*.pptx
+*.png
+*.jpg
+*.txt
+!requirements.txt
+!README.md
+
+# Python ve Ortam cache/temp dosyalari
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+venv/
+env/
+
+# IDE dosyalari
+.vscode/
+.idea/
+
+# Isletim Sistemi dosyalari
+.DS_Store
+Thumbs.db
+~$*
+
+# Tezi olustururken kullanilan scriptler (Klasor olarak ignore edilir)
+tez_olusturma_kodlari/
+organize.py
+
+# Mahremiyet iceren dosyalar (Klasor olarak ignore edilir)
+private/
+.spm/
